@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# promo videos are uploaded to social sites, not served with the game
+promo/
