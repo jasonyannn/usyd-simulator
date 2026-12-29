@@ -8,6 +8,14 @@ Press C (or tap Sit) to sit on any chair or bench, or next to someone.
 
 The clubs and societies fair is on Eastern Avenue, 9 am to 5 pm in game time. The societies are made up for the game.
 
+Doors open by themselves: walk up and keep walking. They stay shut outside opening hours.
+
+The Wentworth Building has five levels, joined by stairs and lifts: 1 shops, SRC and Honi Soit; 2 food court and Hermann's Bar; 3 health services and Laneway; 4 International Student Lounge, Game Square and USU Hub; 5 Centre for English Teaching. Room positions follow the University's public campus map (https://maps.sydney.edu.au), redrawn and simplified by hand. Menus, prices and what staff say are made up. Hermann's beer garden is on the lawn at City Road and Butlin Avenue.
+
+Finish a snack and you hold the wrapper until you find a bin. Bins show on the minimap while you carry rubbish.
+
+Street lamps and litter bins: City of Sydney open data (https://data.cityofsydney.nsw.gov.au, CC BY 4.0) and OpenStreetMap. Benches and drinking taps: OpenStreetMap. Few campus lamps are mapped, and City Road's are in neither source, so those are estimated, along with ten bins near building doors.
+
 Map data (c) OpenStreetMap contributors (ODbL). The roads, the crossings and the City Road footbridge come from the same data. NPC voices made with Kokoro (Apache-2.0), except the Australian ones (voices/au_*.mp3), which were generated with ElevenLabs.
 
 Characters are adapted from pixiv's VRoid sample models (CC0, https://opengameart.org/content/vroid-studio-cc0-models). To rebuild them, see tools/README.md.
