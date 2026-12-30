@@ -1,0 +1,1 @@
+[out:json][timeout:90];(way[building](-33.8995,151.1755,-33.8805,151.2035);relation[building](-33.8995,151.1755,-33.8805,151.2035);way["building:part"](-33.8945,151.1945,-33.8885,151.2015);relation["building:part"](-33.8945,151.1945,-33.8885,151.2015););out body geom;

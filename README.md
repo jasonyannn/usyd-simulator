@@ -2,7 +2,7 @@
 
 A free-roam browser game of the University of Sydney Camperdown campus. Unofficial, not endorsed by the University of Sydney.
 
-Open index.html in a browser, or deploy the folder as a static site (no build step). Keep the assets folder next to index.html: it holds the characters, lectures and club list.
+Open index.html in a browser, or deploy the folder as a static site (no build step). Keep the assets folder next to index.html: it holds the map, characters, lectures and club list.
 
 When you create your student, drag the scene (or use the arrow keys or the two buttons) to turn them around, and set their height, weight and shoes.
 
@@ -29,6 +29,10 @@ Hermann's Bar has live jazz Tuesday to Friday, with a different band at noon, 3 
 In the International Student Lounge, the Mahjong Society plays on Monday and Friday from 12 to 3 pm and Wednesday from 3 to 6 pm, and SUAnime has a screening on Tuesday and Friday from 4 to 7 pm and Thursday from 1 to 4 pm. Those times and the shows on the screen are made up.
 
 Students come from Chinese, Australian, Indian, Korean, Vietnamese and mixed backgrounds. Mandarin, Hindi, Korean and Vietnamese lines have English subtitles.
+
+The map covers the whole Camperdown and Darlington campus, the streets around it and Redfern Station. Buildings, roads, paths, crossings, railway tracks and platforms sit where OpenStreetMap has them (downloaded 31 December 2026). OpenStreetMap does not give a height for every building, so many are estimated. Few buildings are mapped in Forest Lodge, so it looks emptier than it is. The data lives in assets/map.js; tools/map/README.md explains how to rebuild it.
+
+Redfern Station has all 12 platforms: 1 to 10 in the open and 11 and 12 underground. Go in from Lawson Street, Gibbons Street, Little Eveleigh Street or Marian Street. Stairs, escalators and lifts go down to the platforms. Trains stop, open their doors and leave; walk up to an open door to take a day trip to the city, the beaches or the west. Bikes and horses stay outside. The layout follows OpenStreetMap, and the look follows descriptions of the station and its 2023 southern concourse by the architects DesignInc (https://www.designinc.com.au/project/redfern-station-upgrade), Transport for NSW (https://www.transport.nsw.gov.au/projects/current-projects/redfern-station-upgrade-new-southern-concourse) and Wikipedia (https://en.wikipedia.org/wiki/Redfern_railway_station). Heights and building details are estimated. Timetables, fares, trips, announcements and which line uses which platform are made up or simplified. Not affiliated with Transport for NSW or Sydney Trains.
 
 Finish a snack and you hold the wrapper until you find a bin. Bins show on the minimap while you carry rubbish.
 
