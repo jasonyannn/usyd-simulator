@@ -2,7 +2,7 @@
 
 A free-roam browser game of the University of Sydney Camperdown campus. Unofficial, not endorsed by the University of Sydney.
 
-Open index.html in a browser, or deploy the folder as a static site (no build step). Keep the assets folder next to index.html: it holds the characters.
+Open index.html in a browser, or deploy the folder as a static site (no build step). Keep the assets folder next to index.html: it holds the characters, lectures and club list.
 
 Press C (or tap Sit) to sit on any chair or bench, or next to someone.
 
@@ -12,7 +12,7 @@ Jump at a car, or press E beside one that has stopped, to climb onto it. It carr
 
 Press P to take out your phone. The Camera tab takes selfies.
 
-The clubs and societies fair is on Eastern Avenue, 9 am to 5 pm in game time. The societies are made up for the game.
+The clubs and societies fair runs 9 am to 5 pm in game time. All 305 clubs on the University of Sydney Union's list (https://usu.edu.au/clubs-societies/, read 30 December 2026) have a stall: Academic and Professional clubs along Eastern Avenue, the rest on the lawn beside the Quad. The Clubs tab on the phone searches them and shows the way. Names and categories are the USU's and live in assets/clubs.js; the short descriptions, what people say and the activities were written for the game. Not endorsed by the USU or the clubs.
 
 Doors open by themselves: walk up and keep walking. They stay shut outside opening hours.
 
