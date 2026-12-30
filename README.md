@@ -32,6 +32,8 @@ Finish a snack and you hold the wrapper until you find a bin. Bins show on the m
 
 Street lamps and litter bins: City of Sydney open data (https://data.cityofsydney.nsw.gov.au, CC BY 4.0) and OpenStreetMap. Benches and drinking taps: OpenStreetMap. Few campus lamps are mapped, and City Road's are in neither source, so those are estimated, along with ten bins near building doors.
 
+After dark the street lamps light the ground, walls and people around them. Some evenings bring light rain, and wet roads and paths mirror the lamps and buildings. Settings has a Weather choice (changing, clear or light rain). The Low graphics setting leaves out the bloom and reflections, and the game drops them by itself on a slow machine. Eastern Avenue's lamps are estimated.
+
 Map data (c) OpenStreetMap contributors (ODbL). The roads, the crossings and the City Road footbridge come from the same data. NPC voices made with Kokoro (Apache-2.0), except the Australian ones (voices/au_*.mp3), which were generated with ElevenLabs, the Korean, musician, mahjong, SUAnime, club member and most graduation ones (ko_, mu_, mj_, an_, cl_, gr_, fa_, fi_, fz_, fk_), made with Qwen3-TTS (Apache-2.0), and the Vietnamese ones (vi_, fv_), made with VieNeu-TTS v3 Turbo (Apache-2.0).
 
 The jazz in assets/music was arranged for this game. Eight tunes are originals. The others are traditional: When the Saints Go Marching In, Greensleeves, Auld Lang Syne, Scarborough Fair and Sakura. It was recorded with the MuseScore_General SoundFont (MIT; notices in assets/music/SOUNDFONT-LICENSE.md).
