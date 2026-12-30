@@ -14,6 +14,10 @@ Press P to take out your phone. The Camera tab takes selfies.
 
 The clubs and societies fair runs 9 am to 5 pm in game time. All 305 clubs on the University of Sydney Union's list (https://usu.edu.au/clubs-societies/, read 30 December 2026) have a stall: Academic and Professional clubs along Eastern Avenue, the rest on the lawn beside the Quad. The Clubs tab on the phone searches them and shows the way. Names and categories are the USU's and live in assets/clubs.js; the short descriptions, what people say and the activities were written for the game. Not endorsed by the USU or the clubs.
 
+While the stalls are open, club members staff them and walk around nearby with brochures or talk to visitors. Take a brochure to join the club or to be shown its stall.
+
+On Tuesdays, Thursdays and Fridays from 10:30 am to 5:30 pm, graduates in gowns take photos with their families and friends around the Quad. Offer to take one and it is saved to your phone's Camera tab. Those days and times are made up.
+
 Doors open by themselves: walk up and keep walking. They stay shut outside opening hours.
 
 The Wentworth Building has five levels, joined by stairs and lifts: 1 shops, SRC and Honi Soit; 2 food court and Hermann's Bar; 3 health services and Laneway; 4 International Student Lounge, Game Square and USU Hub; 5 Centre for English Teaching. Room positions follow the University's public campus map (https://maps.sydney.edu.au), redrawn and simplified by hand. Menus, prices and what staff say are made up. Hermann's beer garden is on the lawn at City Road and Butlin Avenue.
@@ -28,9 +32,11 @@ Finish a snack and you hold the wrapper until you find a bin. Bins show on the m
 
 Street lamps and litter bins: City of Sydney open data (https://data.cityofsydney.nsw.gov.au, CC BY 4.0) and OpenStreetMap. Benches and drinking taps: OpenStreetMap. Few campus lamps are mapped, and City Road's are in neither source, so those are estimated, along with ten bins near building doors.
 
-Map data (c) OpenStreetMap contributors (ODbL). The roads, the crossings and the City Road footbridge come from the same data. NPC voices made with Kokoro (Apache-2.0), except the Australian ones (voices/au_*.mp3), which were generated with ElevenLabs, the Korean, musician, mahjong and SUAnime ones (ko_, mu_, mj_, an_), made with Qwen3-TTS (Apache-2.0), and the Vietnamese ones (vi_), made with VieNeu-TTS v3 Turbo (Apache-2.0).
+Map data (c) OpenStreetMap contributors (ODbL). The roads, the crossings and the City Road footbridge come from the same data. NPC voices made with Kokoro (Apache-2.0), except the Australian ones (voices/au_*.mp3), which were generated with ElevenLabs, the Korean, musician, mahjong, SUAnime, club member and most graduation ones (ko_, mu_, mj_, an_, cl_, gr_, fa_, fi_, fz_, fk_), made with Qwen3-TTS (Apache-2.0), and the Vietnamese ones (vi_, fv_), made with VieNeu-TTS v3 Turbo (Apache-2.0).
 
 The jazz in assets/music was arranged for this game. Eight tunes are originals. The others are traditional: When the Saints Go Marching In, Greensleeves, Auld Lang Syne, Scarborough Fair and Sakura. It was recorded with the MuseScore_General SoundFont (MIT; notices in assets/music/SOUNDFONT-LICENSE.md).
+
+The logo and tab icons in assets/icons were drawn for this game and do not use the University's crest.
 
 Characters are adapted from pixiv's VRoid sample models (CC0, https://opengameart.org/content/vroid-studio-cc0-models). To rebuild them, see tools/README.md.
 
