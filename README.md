@@ -18,11 +18,19 @@ Doors open by themselves: walk up and keep walking. They stay shut outside openi
 
 The Wentworth Building has five levels, joined by stairs and lifts: 1 shops, SRC and Honi Soit; 2 food court and Hermann's Bar; 3 health services and Laneway; 4 International Student Lounge, Game Square and USU Hub; 5 Centre for English Teaching. Room positions follow the University's public campus map (https://maps.sydney.edu.au), redrawn and simplified by hand. Menus, prices and what staff say are made up. Hermann's beer garden is on the lawn at City Road and Butlin Avenue.
 
+Hermann's Bar has live jazz Tuesday to Friday, with a different band at noon, 3 pm and 6 pm, and a student practising the piano at other times. Ask for a song from in front of the stage. If you jump up there with them, they tell you off, then push you off. The bands are made up.
+
+In the International Student Lounge, the Mahjong Society plays on Monday and Friday from 12 to 3 pm and Wednesday from 3 to 6 pm, and SUAnime has a screening on Tuesday and Friday from 4 to 7 pm and Thursday from 1 to 4 pm. Those times and the shows on the screen are made up.
+
+Students come from Chinese, Australian, Indian, Korean, Vietnamese and mixed backgrounds. Mandarin, Hindi, Korean and Vietnamese lines have English subtitles.
+
 Finish a snack and you hold the wrapper until you find a bin. Bins show on the minimap while you carry rubbish.
 
 Street lamps and litter bins: City of Sydney open data (https://data.cityofsydney.nsw.gov.au, CC BY 4.0) and OpenStreetMap. Benches and drinking taps: OpenStreetMap. Few campus lamps are mapped, and City Road's are in neither source, so those are estimated, along with ten bins near building doors.
 
-Map data (c) OpenStreetMap contributors (ODbL). The roads, the crossings and the City Road footbridge come from the same data. NPC voices made with Kokoro (Apache-2.0), except the Australian ones (voices/au_*.mp3), which were generated with ElevenLabs.
+Map data (c) OpenStreetMap contributors (ODbL). The roads, the crossings and the City Road footbridge come from the same data. NPC voices made with Kokoro (Apache-2.0), except the Australian ones (voices/au_*.mp3), which were generated with ElevenLabs, the Korean, musician, mahjong and SUAnime ones (ko_, mu_, mj_, an_), made with Qwen3-TTS (Apache-2.0), and the Vietnamese ones (vi_), made with VieNeu-TTS v3 Turbo (Apache-2.0).
+
+The jazz in assets/music was arranged for this game. Eight tunes are originals. The others are traditional: When the Saints Go Marching In, Greensleeves, Auld Lang Syne, Scarborough Fair and Sakura. It was recorded with the MuseScore_General SoundFont (MIT; notices in assets/music/SOUNDFONT-LICENSE.md).
 
 Characters are adapted from pixiv's VRoid sample models (CC0, https://opengameart.org/content/vroid-studio-cc0-models). To rebuild them, see tools/README.md.
 
