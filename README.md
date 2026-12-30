@@ -4,6 +4,8 @@ A free-roam browser game of the University of Sydney Camperdown campus. Unoffici
 
 Open index.html in a browser, or deploy the folder as a static site (no build step). Keep the assets folder next to index.html: it holds the characters, lectures and club list.
 
+When you create your student, drag the scene (or use the arrow keys or the two buttons) to turn them around, and set their height, weight and shoes.
+
 Press C (or tap Sit) to sit on any chair or bench, or next to someone.
 
 Press B for a bike or H to whistle for the horse. Hold Shift to gallop. The horse waits where you hop off.
@@ -42,4 +44,4 @@ The logo and tab icons in assets/icons were drawn for this game and do not use t
 
 Characters are adapted from pixiv's VRoid sample models (CC0, https://opengameart.org/content/vroid-studio-cc0-models). To rebuild them, see tools/README.md.
 
-The North Face name and logo are trademarks of their owner. This project is not affiliated with or endorsed by The North Face.
+The North Face, Gucci, Louis Vuitton and Balenciaga names, and The North Face logo, are trademarks of their owners. This project is not affiliated with or endorsed by any of them. The shoes are drawn for this game and carry no brand logos.
