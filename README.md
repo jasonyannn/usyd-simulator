@@ -6,6 +6,12 @@ Open index.html in a browser, or deploy the folder as a static site (no build st
 
 Press C (or tap Sit) to sit on any chair or bench, or next to someone.
 
+Press B for a bike or H to whistle for the horse. Hold Shift to gallop. The horse waits where you hop off.
+
+Jump at a car, or press E beside one that has stopped, to climb onto it. It carries you along when it drives off. Buses are too tall to jump onto, so use E.
+
+Press P to take out your phone. The Camera tab takes selfies.
+
 The clubs and societies fair is on Eastern Avenue, 9 am to 5 pm in game time. The societies are made up for the game.
 
 Doors open by themselves: walk up and keep walking. They stay shut outside opening hours.
