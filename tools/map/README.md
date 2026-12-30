@@ -17,3 +17,18 @@ Keep `work/` out of the repo. The current file was built from data downloaded on
 `map.json` is the game's earlier map. The build keeps its hand-placed campus buildings and tree positions.
 
 The station itself (`buildStation` in `index.html`) is built on top of this data.
+
+## Trees, surfaces, crossings and light poles
+
+`assets/streets.js` is built after `assets/map.js`. Trees and light poles are City of Sydney open data (CC BY 4.0); surfaces and crossings are OpenStreetMap.
+
+```sh
+cp assets/map.js work/
+python3 tools/map/get_city.py work
+python3 tools/map/build_streets.py work assets/streets.js
+python3 tools/map/build_edges.py work assets/streets.js
+```
+
+- `get_city.py` downloads the City's trees, significant trees, lights, light poles and Smartpoles for this area.
+- `build_streets.py` picks a tree shape for each species and fills in campus species from the University's Grounds Conservation Plan (2002).
+- `build_edges.py` adds the smooth-edged ground picture.
