@@ -3708,10 +3708,12 @@ const RDF={id:'redfern',name:'Redfern Station',x:885,z:672,type:'station',ents:[
 const ROUTE={pts:null,k:'',t:0,mesh:null,len:0};
 // the ground as a grid of 1.5 m squares: paths are cheap, lawns less so, busy roads only at crossings; walls, stalls and water are shut
 const PF={c:1.5};
-function pfInit(){const c=PF.c,W=PF.W=Math.ceil(GD.w/c),H=PF.H=Math.ceil(GD.h/c),n=W*H;PF.cost=new Float32Array(n);PF.g=new Float32Array(n);PF.pv=new Int32Array(n);PF.st=new Int32Array(n);PF.run=0;PF.x=new Uint8Array(n);
+function pfInit(){const c=PF.c,W=PF.W=Math.ceil(GD.w/c),H=PF.H=Math.ceil(GD.h/c),n=W*H;PF.cost=new Float32Array(n);PF.g=new Float32Array(n);PF.pv=new Int32Array(n);PF.st=new Int32Array(n);PF.run=0;PF.x=new Uint8Array(n);PF.d=new Uint8Array(n);
+ // keep clear of doorways: one bump there and you would be inside
+ doors.forEach(d=>{for(let o=-2.4;o<=1.8;o+=.7)for(let l=-2.4;l<=2.4;l+=.7){const i=pfI(d.x+d.nx*o+d.nz*l,d.z+d.nz*o-d.nx*l);if(i>=0)PF.d[i]=1}});
  CROSS.forEach(q=>{const L=q.hw+3;for(let u=-L;u<=L;u+=.7)for(let v=-2;v<=2;v+=.7){const i=pfI(q.x+q.dz*u+q.dx*v,q.z-q.dx*u+q.dz*v);if(i>=0)PF.x[i]=q.sig?2:1}})}
 const pfI=(x,z)=>{const i=Math.floor((x-GD.x0)/PF.c),j=Math.floor((z-GD.z0)/PF.c);return i<1||j<1||i>=PF.W-1||j>=PF.H-1?-1:j*PF.W+i},pfX=k=>[GD.x0+(k%PF.W+.5)*PF.c,GD.z0+(Math.floor(k/PF.W)+.5)*PF.c];
-function pfCost(k){let v=PF.cost[k];if(v)return v;const[x,z]=pfX(k),g=gcls(x,z);let h=null;if(nearBridge(x,z,1))h=bridgeAt(x,z,-.6);if(g===4||g===5||h!==null&&h>.2&&h<2.9||inCut(x,z,.8)||inBuilding(x,z,.55)||inLake(x,z))v=1e6;else v=PF.x[k]?(PF.x[k]===2?1.05:1.2):g===7?9:g===2?1.9:g===1?1:1.45;if(v<1e5&&inBuilding(x,z,1.15))v+=2.5;if(v<1e5)treesNear(x,z,t=>{if((t.x-x)**2+(t.z-z)**2<1.4)v+=1.5});return PF.cost[k]=v}
+function pfCost(k){let v=PF.cost[k];if(v)return v;const[x,z]=pfX(k),g=gcls(x,z);let h=null;if(nearBridge(x,z,1))h=bridgeAt(x,z,-.6);if(g===4||g===5||h!==null&&h>.2&&h<2.9||inCut(x,z,.8)||inBuilding(x,z,.55)||inLake(x,z))v=1e6;else v=PF.x[k]?(PF.x[k]===2?1.05:1.2):g===7?9:g===2?1.9:g===1?1:1.45;if(v<1e5&&inBuilding(x,z,1.15))v+=2.5;if(v<1e5&&PF.d[k])v+=4;if(v<1e5)treesNear(x,z,t=>{if((t.x-x)**2+(t.z-z)**2<1.4)v+=1.5});return PF.cost[k]=v}
 function pfFree(x,z){const k=pfI(x,z);if(k<0)return-1;if(pfCost(k)<1e5)return k;let b=-1,bd=1e9;for(let r=1;r<9;r++){for(let i=-r;i<=r;i++)for(let j=-r;j<=r;j++){if(Math.max(Math.abs(i),Math.abs(j))!==r)continue;const q=k+j*PF.W+i;if(q<0||q>=PF.cost.length||pfCost(q)>1e5)continue;const d=i*i+j*j;if(d<bd){bd=d;b=q}}if(b>=0)return b}return-1}
 // shortest way on foot from here to whichever goal is closest
 function routeTo(x,z,goals){if(!PF.W)pfInit();const W=PF.W,c=PF.c,run=++PF.run,{g,pv,st}=PF,s0=pfFree(x,z);if(s0<0)return null;const G2=new Map(),GX=[];goals.forEach((q,i)=>{const k=pfFree(q[0],q[1]);if(k>=0){G2.set(k,i);GX.push([k%W,Math.floor(k/W)])}});if(!GX.length)return null;
